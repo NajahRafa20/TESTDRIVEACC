@@ -1,0 +1,10 @@
+{
+  "dataset": "class",
+  "display_name": "Gomulu Zorluk - Class (Pell & Gregory Ramus)",
+  "classes": [
+    "CLASS 1",
+    "CLASS 2",
+    "CLASS 3"
+  ],
+  "crop_padding": 0.2
+}

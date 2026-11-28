@@ -1,0 +1,11 @@
+# Auto-generated for Gomulu Zorluk - Level (Pell & Gregory Depth)
+path: C:/Users/Asus/OneDrive/Documents/GitHub/TEST DRIVE/training/data/yolo/level
+train: images/train
+val: images/val
+test: images/test
+
+nc: 3
+names:
+  0: 'LEVEL A'
+  1: 'LEVEL B'
+  2: 'LEVEL C'

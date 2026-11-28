@@ -1,0 +1,12 @@
+# Auto-generated for Gomulu Zorluk - Angulation (Winter)
+path: C:/Users/Asus/OneDrive/Documents/GitHub/TEST DRIVE/training/data/yolo/angulation
+train: images/train
+val: images/val
+test: images/test
+
+nc: 4
+names:
+  0: 'distoangular'
+  1: 'horizontal'
+  2: 'mesioangular'
+  3: 'vertical'

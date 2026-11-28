@@ -1,0 +1,11 @@
+# Auto-generated for Gomulu Zorluk - Class (Pell & Gregory Ramus)
+path: C:/Users/Asus/OneDrive/Documents/GitHub/TEST DRIVE/training/data/yolo/class
+train: images/train
+val: images/val
+test: images/test
+
+nc: 3
+names:
+  0: 'CLASS 1'
+  1: 'CLASS 2'
+  2: 'CLASS 3'
