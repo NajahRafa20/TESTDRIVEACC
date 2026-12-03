@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Roboflow Raw Datasets (Do NOT commit datasets to GitHub)
+GÖMÜLÜ-*
+GOMULU*
+gomulu*
+*.tensorflow/
+*.roboflow/
+
+# Prepared Datasets
+pederson_dataset/
+pederson_cropped_dataset/
+yolo_dataset/
+pederson_metadata.csv
+
+# Model weights (Large files hosted on Google Drive)
+*.keras
+*.pt
+*.pth
+*.h5
+*.weights
+!Model/CNN/.gitkeep
+!Model/YOLO/.gitkeep
+
+# Training runs & generated outputs
+runs/
+pederson_yolo11/
+outputs/
+*.log
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
